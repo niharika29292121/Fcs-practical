@@ -1,0 +1,36 @@
+Fundamentals of Computer Science (26CSE0107)
+Chitkara University, Punjab
+Name: Niharika | Roll No.: 2610991103 | Semester: 1st | Batch: 2026-2030
+Submitted To: Dr. Deepinder Singh (Associate Professor)
+
+======================================================================
+PROGRAM 10
+TITLE : Cloud Computing Concepts: Service and Deployment Models
+LAB PLAN : Lab 22-23
+COURSE OUTCOME : CO5
+======================================================================
+
+AIM:
+To understand the basic concepts of cloud computing, including the cloud service models (IaaS, PaaS, SaaS) and deployment models, through hands-on activities.
+
+THEORY:
+Cloud computing is on-demand delivery of computing resources (servers, storage, databases, networking, software) over the Internet with pay-as-you-go pricing.
+Characteristics: on-demand self-service, broad network access, resource pooling, rapid elasticity, measured service.
+Service models: IaaS, PaaS, SaaS. Deployment models: public, private, hybrid, community. (Tables in cloud_models_summary.md)
+
+PROCEDURE / COMMANDS USED:
+Hands-on activity (no source code in this practical):
+1. Created a free-tier Google Cloud account and opened the management console.
+2. Identified Compute Engine (IaaS), App Engine (PaaS) and Cloud Storage / Google Workspace (SaaS-type).
+3. Observed the billing dashboard and region/zone selection (pay-as-you-go, resource pooling).
+4. Used Gmail and Google Docs from the browser as examples of SaaS.
+
+FILES IN THIS FOLDER:
+cloud_models_summary.md - tables of service and deployment models (this practical has no program code)
+practical_10_details.txt - this file
+
+OUTPUT / OBSERVATIONS:
+Responsibility diagram: On-premises = customer manages everything; IaaS = customer manages OS, middleware, runtime, data, apps; PaaS = customer manages data and apps; SaaS = provider manages everything.
+
+RESULT:
+The cloud service models (IaaS, PaaS, SaaS) and deployment models (public, private, hybrid, community) were studied through hands-on activities.

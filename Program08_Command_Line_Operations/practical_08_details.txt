@@ -1,0 +1,36 @@
+Fundamentals of Computer Science (26CSE0107)
+Chitkara University, Punjab
+Name: Niharika | Roll No.: 2610991103 | Semester: 1st | Batch: 2026-2030
+Submitted To: Dr. Deepinder Singh (Associate Professor)
+
+======================================================================
+PROGRAM 8
+TITLE : Command-Line Operations: File Management, Navigation, Viewing and Help
+LAB PLAN : Lab 17-19
+COURSE OUTCOME : CO4
+======================================================================
+
+AIM:
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing and obtaining command help through the terminal.
+
+THEORY:
+> overwrites a file and >> appends to it. wc prints lines, words and bytes. find searches for files by name; grep searches text inside files (-n line numbers, -c count). ls -R lists recursively.
+Help: command --help (short summary), man command (full manual), help builtin (shell built-ins). Tab completes names; Up arrow recalls old commands.
+
+PROCEDURE / COMMANDS USED:
+See commands.sh.
+
+FILES IN THIS FOLDER:
+commands.sh - commands used
+practical_08_details.txt - this file
+
+OUTPUT / OBSERVATIONS:
+cat a.txt -> Linux is free / Ubuntu is a Linux distribution
+wc a.txt -> 2 8 45 a.txt
+find . -name "*.txt" -> ./notes.txt ./a.txt
+grep -n "Linux" a.txt -> 1:Linux is free  2:Ubuntu is a Linux distribution
+grep -c "Ubuntu" a.txt -> 1
+type cd -> cd is a shell builtin
+
+RESULT:
+File management, navigation, viewing and help operations were performed using the terminal.

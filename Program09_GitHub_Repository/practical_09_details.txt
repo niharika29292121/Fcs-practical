@@ -1,0 +1,37 @@
+Fundamentals of Computer Science (26CSE0107)
+Chitkara University, Punjab
+Name: Niharika | Roll No.: 2610991103 | Semester: 1st | Batch: 2026-2030
+Submitted To: Dr. Deepinder Singh (Associate Professor)
+
+======================================================================
+PROGRAM 9
+TITLE : Creating and Managing a GitHub Repository
+LAB PLAN : Lab 20-21
+COURSE OUTCOME : CO5
+======================================================================
+
+AIM:
+To create and manage a GitHub repository and synchronise the local and remote repositories using basic Git commands.
+
+THEORY:
+GitHub hosts Git repositories (the remote) so code can be backed up and shared.
+git push sends local commits to the remote; git pull brings remote changes to the local copy; git clone makes a full local copy of a remote repository.
+
+PROCEDURE / COMMANDS USED:
+1. Open github.com, sign in, click New repository, name it fcs-practical, choose Public, Create.
+2. Copy the HTTPS URL (use a Personal Access Token when pushing).
+3. Run the commands in github_commands.sh.
+
+FILES IN THIS FOLDER:
+github_commands.sh - Git/GitHub commands used
+practical_09_details.txt - this file
+
+OUTPUT / OBSERVATIONS:
+[main (root-commit) 3834aac] First commit
+origin https://github.com/niharika-fcs/fcs-practical.git (fetch) / (push)
+git push -u origin main -> [new branch] main -> main ; branch 'main' set up to track 'origin/main'
+git pull -> Already up to date.
+git clone -> Cloning into 'fcs-practical'... done.
+
+RESULT:
+A GitHub repository was created and linked with the local repository, and changes were synchronised using push, pull and clone.
