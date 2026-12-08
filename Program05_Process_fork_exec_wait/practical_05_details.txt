@@ -1,0 +1,41 @@
+Fundamentals of Computer Science (26CSE0107)
+Chitkara University, Punjab
+Name: Niharika | Roll No.: 2610991103 | Semester: 1st | Batch: 2026-2030
+Submitted To: Dr. Deepinder Singh (Associate Professor)
+
+======================================================================
+PROGRAM 5
+TITLE : Process Creation and Management using fork(), exec() and wait()
+LAB PLAN : Lab 9-10
+COURSE OUTCOME : CO4
+======================================================================
+
+AIM:
+To write programs that create and manage processes using the system calls fork(), exec() and wait(), and to study the parent-child relationship and process life cycle in Linux.
+
+THEORY:
+A process is a program in execution. Every process (except the first, init/systemd) is created by another process using fork().
+fork() - creates a child; returns 0 in the child and the child's PID in the parent.
+exec() - replaces the current process image with a new program.
+wait() - parent waits until a child terminates and collects its exit status.
+Process states: New, Ready, Running, Waiting, Terminated. If a child ends but the parent has not called wait(), the child stays a zombie (state Z). The PPID column of ps shows the parent-child relationship.
+
+PROCEDURE / COMMANDS USED:
+Compile each file with gcc and run it (see commands.sh).
+
+FILES IN THIS FOLDER:
+fork1.c   - fork() demo
+exec1.c   - exec() demo
+wait1.c   - fork + exec + wait demo
+zombie.c  - zombie process demo
+commands.sh - compile/run commands
+practical_05_details.txt - this file
+
+OUTPUT / OBSERVATIONS:
+fork1 : Child : PID = 917, Parent PID = 916 / Parent: PID = 916, Child PID = 917
+exec1 : Before exec: PID = 923 / -rw-r--r-- 1 niharika niharika 257 Dec 6 11:46 exec1.c  (statements after execl() never run)
+wait1 : Parent (PID 929) waiting for child 930 / Child (PID 930) running 'date' / Sun Dec 6 11:46:18 IST 2026 / Child exited with status 0
+zombie: ps shows PID 2419, PPID 2418, STAT Z, [zombie] <defunct>
+
+RESULT:
+Processes were created and managed using fork(), exec() and wait(), and the parent-child relationship was studied.

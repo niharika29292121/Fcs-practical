@@ -1,0 +1,36 @@
+Fundamentals of Computer Science (26CSE0107)
+Chitkara University, Punjab
+Name: Niharika | Roll No.: 2610991103 | Semester: 1st | Batch: 2026-2030
+Submitted To: Dr. Deepinder Singh (Associate Professor)
+
+======================================================================
+PROGRAM 6
+TITLE : Linux Memory Management Commands and Memory Allocation System Calls
+LAB PLAN : Lab 11-13
+COURSE OUTCOME : CO2, CO4
+======================================================================
+
+AIM:
+To implement Linux memory management commands (free, vmstat) and the memory allocation system calls (malloc, brk, sbrk), and to analyse how memory is allocated and used by running processes.
+
+THEORY:
+Linux uses virtual memory: each process has its own address space (code, data, heap, stack) mapped by the kernel to physical RAM in fixed-size pages; inactive pages move to swap.
+free -h : RAM and swap | vmstat : virtual memory, I/O, CPU statistics (vmstat 1 5 = every 1 s, 5 times) | /proc/meminfo : detailed kernel memory info.
+malloc() allocates on the heap and free() releases it. The heap grows by moving the program break using brk() and sbrk(). sbrk(0) returns the current break; sbrk(n) raises it by n bytes.
+
+PROCEDURE / COMMANDS USED:
+Run the commands in commands.sh, then compile and run memalloc.c.
+
+FILES IN THIS FOLDER:
+memalloc.c  - malloc/sbrk/brk program
+commands.sh - memory commands + compile/run
+practical_06_details.txt - this file
+
+OUTPUT / OBSERVATIONS:
+MemTotal 4019200 kB, MemFree 1448212 kB, MemAvailable 2518340 kB, Buffers 52408 kB, Cached 1394876 kB
+memalloc output: Initial break 0x563b998b5000 ; malloc(4000) -> 0x563b998b62b0 ; break now 0x563b998d6000
+sbrk(4096) old break 0x563b998d6000 ; new break 0x563b998d7000 ; after brk(old) 0x563b998d6000
+Analysis: the break moved up after malloc() (heap extended), rose by exactly 4096 bytes after sbrk(4096) and returned after brk(old). Addresses differ per run because of ASLR.
+
+RESULT:
+Memory commands were executed and the working of malloc, brk and sbrk was studied through a C program.

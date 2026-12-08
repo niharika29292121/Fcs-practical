@@ -1,0 +1,40 @@
+Fundamentals of Computer Science (26CSE0107)
+Chitkara University, Punjab
+Name: Niharika | Roll No.: 2610991103 | Semester: 1st | Batch: 2026-2030
+Submitted To: Dr. Deepinder Singh (Associate Professor)
+
+======================================================================
+PROGRAM 7
+TITLE : Version Control and Basic Git Operations
+LAB PLAN : Lab 14-16
+COURSE OUTCOME : CO5
+======================================================================
+
+AIM:
+To understand the basic concepts of version control and perform fundamental Git operations such as repository creation, staging, committing and viewing the commit history.
+
+THEORY:
+Version control records changes to files over time so earlier versions can be recalled and many people can collaborate. Git is a distributed VCS: every user has a full local repository.
+Files move through three areas: working directory -> staging area -> repository.
+git init (create repo) | git add file (stage) | git commit -m "msg" (save snapshot) | git status | git log | git diff (unstaged changes).
+
+PROCEDURE / COMMANDS USED:
+See git_commands.sh. hello.c is the file committed to the repository.
+
+FILES IN THIS FOLDER:
+hello.c          - file committed to the repository
+git_commands.sh  - Git commands used
+practical_07_details.txt - this file
+
+OUTPUT / OBSERVATIONS:
+Initialized empty Git repository in .../Program7/fcs-project/.git/
+[main (root-commit) a54574c] Add README file
+[main 9ed6bae] Add hello.c program (1 file changed, 7 insertions)
+[main a2f2a46] Update README
+git log --oneline:
+a2f2a46 Update README
+9ed6bae Add hello.c program
+a54574c Add README file
+
+RESULT:
+A Git repository was created and files were staged, committed and the commit history was viewed.
