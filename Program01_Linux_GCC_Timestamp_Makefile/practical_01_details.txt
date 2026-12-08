@@ -1,0 +1,45 @@
+Fundamentals of Computer Science (26CSE0107)
+Chitkara University, Punjab
+Name: Niharika | Roll No.: 2610991103 | Semester: 1st | Batch: 2026-2030
+Submitted To: Dr. Deepinder Singh (Associate Professor)
+
+======================================================================
+PROGRAM 1
+TITLE : Installation of Linux, GCC Compiler, Time Stamping and Makefile
+LAB PLAN : Lab 1-2
+COURSE OUTCOME : CO4
+======================================================================
+
+AIM:
+To install and configure a Linux operating system, to learn the basics of the GCC compiler (compilation and execution of a C program), to understand file time stamping and to automate execution using a Makefile.
+
+THEORY:
+Linux is a free, open-source, multi-user and multitasking OS. Ubuntu 24.04 LTS was installed in Oracle VirtualBox (4 GB RAM, 2 CPUs, 25 GB disk).
+GCC (GNU Compiler Collection) compiles C in four stages: preprocessing (-E), compilation to assembly (-S), assembly to object code (-c) and linking.
+Options: -o name (output name), -Wall (all warnings), -E, -S, -c.
+Every Linux file has three timestamps: Access (last read), Modify (last content change), Change (last metadata change). View with stat; change with touch -a / touch -m and -t [[CC]YY]MMDDhhmm[.ss].
+make reads a Makefile and rebuilds only targets whose sources changed. Recipe lines begin with a TAB.
+
+PROCEDURE / COMMANDS USED:
+1. Download Ubuntu ISO, create the VM in VirtualBox, install Ubuntu ("Erase disk" affects only the virtual disk), create user niharika.
+2. Update and customise: sudo apt update / upgrade, hostnamectl, gsettings (see commands.sh).
+3. Install GCC: sudo apt install build-essential ; gcc --version
+4. Write hello.c, compile stage by stage (gcc -E, -S, -c, -Wall -o hello) and run ./hello
+5. View and change timestamps with stat and touch -a / -m -t
+6. Create the Makefile and run make, make run, make clean
+
+FILES IN THIS FOLDER:
+hello.c      - C source code
+Makefile     - automates compile / run / clean
+commands.sh  - all terminal commands used
+practical_01_details.txt - this file
+
+OUTPUT / OBSERVATIONS:
+lsb_release -a  -> Ubuntu 24.04.1 LTS (noble); uname -r -> 6.8.0-45-generic; hostname -> niharika-vm
+gcc --version -> gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+./hello -> Hello, this is Fundamentals of Computer Science
+Timestamps after touch: Access 2026-01-01 12:00:00, Modify 2026-12-05 10:30:15
+make -> gcc -Wall hello.c -o hello ; make run -> ./hello ; second make -> make: 'hello' is up to date.
+
+RESULT:
+Ubuntu Linux was installed and customised, a C program was compiled and executed with GCC, file timestamps were viewed and changed, and the build was automated with a Makefile.

@@ -1,0 +1,40 @@
+Fundamentals of Computer Science (26CSE0107)
+Chitkara University, Punjab
+Name: Niharika | Roll No.: 2610991103 | Semester: 1st | Batch: 2026-2030
+Submitted To: Dr. Deepinder Singh (Associate Professor)
+
+======================================================================
+PROGRAM 2
+TITLE : Basic Commands of Linux OS: Navigation, File Manipulation and Viewing
+LAB PLAN : Lab 3-4
+COURSE OUTCOME : CO4
+======================================================================
+
+AIM:
+To study and execute the basic Linux commands for navigation (ls, cd), file manipulation (cp, mv, rm) and file viewing (cat, less), along with whereis and whatis and their options.
+
+THEORY:
+A Linux command has the form: command [options] [arguments].
+Navigation: ls (list), ls -l (long), ls -a (hidden files), ls -lh (human-readable sizes), cd folder, cd .., cd ~ / cd.
+File manipulation: cp src dest (-r for folders), mv src dest (move/rename), rm file (-r folders, -i ask first).
+Viewing: cat (whole file), head / tail (first / last lines), less (page by page).
+Locating: whereis (location), whatis (one-line description), which (path that will be executed).
+
+PROCEDURE / COMMANDS USED:
+See commands.sh for the exact command sequence. notes.txt is the sample file used for viewing commands.
+
+FILES IN THIS FOLDER:
+notes.txt   - sample text file used for cat/head/tail/less
+commands.sh - commands used
+practical_02_details.txt - this file
+
+OUTPUT / OBSERVATIONS:
+whereis ls -> ls: /usr/bin/ls /usr/share/man/man1/ls.1.gz
+whatis cp   -> cp (1) - copy files and directories
+whatis mv   -> mv (1) - move (rename) files
+which gcc   -> /usr/bin/gcc
+cat -n notes.txt prints the 6 lines with line numbers; head -n 3 shows lines 1-3; tail -n 2 shows lines 5-6.
+After cp/mv/rm: ls shows Docs and notes.txt; ls Docs shows backup.txt and report.txt.
+
+RESULT:
+The basic Linux commands for navigation, file manipulation and viewing were executed successfully.

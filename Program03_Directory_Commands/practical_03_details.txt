@@ -1,0 +1,36 @@
+Fundamentals of Computer Science (26CSE0107)
+Chitkara University, Punjab
+Name: Niharika | Roll No.: 2610991103 | Semester: 1st | Batch: 2026-2030
+Submitted To: Dr. Deepinder Singh (Associate Professor)
+
+======================================================================
+PROGRAM 3
+TITLE : Directory-Oriented Commands: cd, pwd, mkdir and rmdir
+LAB PLAN : Lab 5-6
+COURSE OUTCOME : CO4
+======================================================================
+
+AIM:
+To execute the directory-oriented commands cd, pwd, mkdir and rmdir and their options.
+
+THEORY:
+A directory (folder) is a special file that stores other files.
+pwd - print working directory | mkdir name - create | mkdir -p a/b/c - nested | mkdir -v - verbose
+rmdir name - remove EMPTY directory | rmdir -p a/b/c - remove directory and empty parents
+cd dir / cd .. / cd - (previous directory) / cd (home).
+
+PROCEDURE / COMMANDS USED:
+See commands.sh.
+
+FILES IN THIS FOLDER:
+commands.sh - commands used
+practical_03_details.txt - this file
+
+OUTPUT / OBSERVATIONS:
+mkdir -v Notes Images -> mkdir: created directory 'Notes' / 'Images'
+mkdir -p College/Sem1/FCS creates the nested path; cd College/Sem1/FCS -> /home/niharika/FCS_Lab/Program3/College/Sem1/FCS
+rmdir College -> rmdir: failed to remove 'College': Directory not empty
+rmdir -p College/Sem1/FCS removed FCS, then Sem1, then College. ls now shows only: Project
+
+RESULT:
+Directories were created, navigated and removed successfully using cd, pwd, mkdir and rmdir.
